@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nature's Own Apothecary</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Georgia, serif;
+      background: linear-gradient(to bottom right, #f3efe7, #e6dccd);
+      color: #3d352f;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.92);
+      width: 100%;
+      max-width: 1100px;
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .left {
+      background: linear-gradient(to bottom right, #d7c8b5, #efe6d6);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 60px 40px;
+      text-align: center;
+    }
+
+    .tea-icon {
+      font-size: 90px;
+      margin-bottom: 20px;
+    }
+
+    .left h2 {
+      font-size: 42px;
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+
+    .left p {
+      font-size: 18px;
+      line-height: 1.7;
+      max-width: 420px;
+    }
+
+    .right {
+      padding: 70px 50px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .brand {
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      font-size: 14px;
+      color: #8b7d71;
+      margin-bottom: 20px;
+    }
+
+    .right h1 {
+      font-size: 64px;
+      margin-bottom: 25px;
+      line-height: 1.1;
+      color: #2f2722;
+    }
+
+    .description {
+      font-size: 19px;
+      line-height: 1.8;
+      color: #5f564f;
+      margin-bottom: 35px;
+    }
+
+    .email-form {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 35px;
+    }
+
+    .email-form input {
+      flex: 1;
+      min-width: 220px;
+      padding: 16px;
+      border-radius: 16px;
+      border: 1px solid #cbbfb2;
+      font-size: 16px;
+    }
+
+    .email-form button {
+      padding: 16px 24px;
+      border: none;
+      border-radius: 16px;
+      background: #3d352f;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .email-form button:hover {
+      opacity: 0.9;
+    }
+
+    .socials {
+      display: flex;
+      gap: 20px;
+      font-size: 15px;
+    }
+
+    .socials a {
+      text-decoration: none;
+      color: #7b6f64;
+      transition: 0.3s;
+    }
+
+    .socials a:hover {
+      color: #2f2722;
+    }
+
+    @media (max-width: 900px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+
+      .right {
+        padding: 50px 30px;
+      }
+
+      .right h1 {
+        font-size: 50px;
+      }
+
+      .left h2 {
+        font-size: 34px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="left">
+      <div class="tea-icon">🍵</div>
+
+      <h2>Herbal Teas & Botanical Blends</h2>
+
+      <p>
+        Small-batch loose leaf teas, calming herbs, natural spices, and
+        intentional wellness goods inspired by nature.
+      </p>
+    </div>
+
+    <div class="right">
+      <div class="brand">Nature's Own Apothecary</div>
+
+      <h1>Launching Soon</h1>
+
+      <p class="description">
+        A modern herbal apothecary centered around herbal teas, botanical
+        ingredients, and everyday rituals for a slower, more grounded
+        lifestyle.
+      </p>
+
+      <form class="email-form">
+        <input type="email" placeholder="Enter your email" />
+        <button type="submit">Notify Me</button>
+      </form>
+
+      <div class="socials">
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">Pinterest</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
